@@ -1,0 +1,15 @@
+# Backend
+backend/venv/
+backend/chroma_db/
+backend/__pycache__/
+backend/.env
+backend/services/__pycache__/
+backend/routes/__pycache__/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Sistema
+.DS_Store
+Thumbs.db
